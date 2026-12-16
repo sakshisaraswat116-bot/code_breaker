@@ -1,0 +1,12 @@
+[
+    {
+        "name": "arya1",
+        "score": 80,
+        "difficulty": "Easy"
+    },
+    {
+        "name": "arya",
+        "score": 60,
+        "difficulty": "Easy"
+    }
+]

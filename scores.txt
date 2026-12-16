@@ -1,0 +1,4 @@
+arya,Medium,100
+Aps,Medium,80
+arya,Medium,40
+aps,Easy,40
